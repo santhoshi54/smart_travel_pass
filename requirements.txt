@@ -1,0 +1,8 @@
+streamlit>=1.45
+qrcode[pil]
+opencv-python-headless
+pdfplumber
+pypdfium2
+pytesseract
+pillow
+numpy
